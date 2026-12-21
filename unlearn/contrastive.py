@@ -245,7 +245,7 @@ def CON(data_loaders, model, criterion, optimizer, epoch, args, mask=None):
     losses = utils.AverageMeter()
     top1 = utils.AverageMeter()
     model.train()
-    if epoch < 8:
+    if epoch < 2:
         for m in range(1):
             for i, (image, target) in enumerate(forget_loader):
 
