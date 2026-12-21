@@ -16,7 +16,7 @@ from .boundary_sh import boundary_shrink
 
 from .RL_min import RL_min
 
-from .Con import CON
+from .contrastive import CON
 
 def raw(data_loaders, model, criterion, args, mask=None):
     pass
